@@ -1,94 +1,9 @@
 {
-  "tradingDate": "2026-12-04",
-  "lastUpdated": "2026-12-04 16:15:56 US/Eastern",
-  "generatedAt": "2026-12-05T03:44:42Z",
+  "tradingDate": "2026-12-08",
+  "lastUpdated": "2026-12-08 22:20:42 US/Eastern",
+  "generatedAt": "2026-12-09T06:58:54Z",
   "source": "Alpha Vantage",
   "apiCalls": 2,
   "seed": false,
-  "stocks": [
-    {
-      "rank": 1,
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 138.63,
-      "change": -11.94,
-      "changePercent": -7.9299,
-      "volume": 328925728,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    },
-    {
-      "rank": 2,
-      "ticker": "EVRL",
-      "name": "Everli Global Holdings Inc - Class A",
-      "price": 1.245,
-      "change": 0.7858,
-      "changePercent": 171.1237,
-      "volume": 192500828,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    },
-    {
-      "rank": 3,
-      "ticker": "ANT",
-      "name": "Anthropic PBC - Class A",
-      "price": 126.0,
-      "change": 4.96,
-      "changePercent": 4.0978,
-      "volume": 179985234,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    },
-    {
-      "rank": 4,
-      "ticker": "SNDK",
-      "name": "Sandisk Corp",
-      "price": 102.5,
-      "change": 1.38,
-      "changePercent": 1.3647,
-      "volume": 151994392,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    },
-    {
-      "rank": 5,
-      "ticker": "INTC",
-      "name": "Intel Corp",
-      "price": 58.465,
-      "change": -4.595,
-      "changePercent": -7.2867,
-      "volume": 108422428,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    },
-    {
-      "rank": 6,
-      "ticker": "PATH",
-      "name": "UiPath Inc - Class A",
-      "price": 10.4399,
-      "change": -0.9701,
-      "changePercent": -8.5022,
-      "volume": 81414833,
-      "exchange": "",
-      "sector": "",
-      "industry": "",
-      "marketCap": null,
-      "description": ""
-    }
-  ]
+  "stocks": []
 }
